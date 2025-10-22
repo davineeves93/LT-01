@@ -27,7 +27,7 @@ export function Header() {
           <Link href="/" className="flex items-center gap-3 group">
             <BookOpen className="h-8 w-8 text-primary transition-transform group-hover:rotate-[-5deg]" />
             <span className="text-xl font-bold text-primary tracking-tight">
-              Dominando a Matemática
+              Aula Mágica
             </span>
           </Link>
           <nav className="flex">

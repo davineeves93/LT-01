@@ -4,8 +4,8 @@ import { Toaster } from '@/components/ui/toaster';
 import { Analytics } from '@/components/analytics';
 
 export const metadata: Metadata = {
-  title: 'Dominando a Matemática',
-  description: 'Recupere seu tempo e o prazer de ensinar com o Dominando a Matemática — um pacote com mais de 700 atividades prontas, lindas e 100% alinhadas à BNCC.',
+  title: 'Aula Mágica',
+  description: 'Recupere seu tempo e o prazer de ensinar com o Aula Mágica — um pacote com mais de 700 atividades prontas, lindas e 100% alinhadas à BNCC.',
 };
 
 export default function RootLayout({

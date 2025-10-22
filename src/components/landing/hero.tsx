@@ -20,7 +20,7 @@ export function Hero() {
               Você está exausta de planejar aulas e ainda ouvir que precisa ser mais criativa?
             </h1>
             <p className="text-lg text-muted-foreground max-w-xl mx-auto lg:mx-0">
-              Recupere seu tempo e o prazer de ensinar com o Dominando a Matemática — um pacote com mais de 700 atividades prontas, lindas e 100% alinhadas à BNCC.
+              Recupere seu tempo e o prazer de ensinar com o Aula Mágica — um pacote com mais de 700 atividades prontas, lindas e 100% alinhadas à BNCC.
             </p>
             <ul className="space-y-3 inline-block text-left mx-auto lg:mx-0">
               {benefits.map((benefit) => (

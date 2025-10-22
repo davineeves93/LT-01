@@ -22,10 +22,10 @@ export function Footer() {
         <div className="border-t pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
           <div className="flex items-center gap-2">
             <BookOpen className="h-5 w-5 text-primary" />
-            <span className="text-sm font-semibold text-primary">Dominando a Matemática</span>
+            <span className="text-sm font-semibold text-primary">Aula Mágica</span>
           </div>
           <p className="text-sm text-muted-foreground order-last sm:order-none">
-            &copy; {new Date().getFullYear()} Dominando a Matemática. Todos os direitos reservados.
+            &copy; {new Date().getFullYear()} Aula Mágica. Todos os direitos reservados.
           </p>
           <div className="flex items-center gap-4 text-sm">
             <Link href="#" className="text-muted-foreground hover:text-primary transition-colors">

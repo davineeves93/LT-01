@@ -38,7 +38,7 @@ export function Hero() {
           </div>
           <div className="flex justify-center items-center">
             <Image
-              src="https://picsum.photos/seed/math/600/500"
+              src="/images/familia-estudando-matematica.jpg"
               alt="Uma família feliz aprendendo matemática junta em casa, com pais ajudando duas crianças com seus estudos."
               width={600}
               height={500}

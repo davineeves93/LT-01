@@ -5,6 +5,7 @@ import { Solution } from '@/components/landing/solution';
 import { Pricing } from '@/components/landing/pricing';
 import { Footer } from '@/components/landing/footer';
 import AnimatedSection from '@/components/landing/animated-section';
+import SalesPopup from '@/components/landing/sales-popup';
 
 export default function Home() {
   return (
@@ -23,6 +24,7 @@ export default function Home() {
         </AnimatedSection>
       </main>
       <Footer />
+      <SalesPopup />
     </div>
   );
 }

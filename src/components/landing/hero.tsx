@@ -2,11 +2,8 @@ import Image from 'next/image';
 import { CheckCircle2 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 export function Hero() {
-  const heroImage = PlaceHolderImages.find(p => p.id === 'hero-product-image');
-
   const benefits = [
     "Acesso imediato após a compra",
     "PDFs prontos para imprimir",
@@ -41,17 +38,15 @@ export function Hero() {
           </div>
           <div className="relative w-full aspect-square lg:aspect-[6/5] rounded-2xl overflow-hidden shadow-2xl group">
              <div className="absolute inset-0 bg-primary/5 group-hover:bg-transparent transition-colors duration-300 z-10"></div>
-            {heroImage && (
               <Image
-                src={heroImage.imageUrl}
-                alt={heroImage.description}
+                src="/images/familia-estudando-matematica.jpg"
+                alt="Uma família feliz aprendendo matemática junta em casa, com pais ajudando duas crianças com seus estudos."
                 fill
                 className="object-cover group-hover:scale-105 transition-transform duration-500"
                 sizes="(max-width: 1024px) 100vw, 50vw"
                 priority
-                data-ai-hint={heroImage.imageHint}
+                data-ai-hint="family learning"
               />
-            )}
           </div>
         </div>
       </div>

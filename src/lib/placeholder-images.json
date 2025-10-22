@@ -1,3 +1,10 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-product-image",
+      "description": "Mockup of the 'Dominando a Matemática' product on book covers and a tablet.",
+      "imageUrl": "https://images.unsplash.com/photo-1628794397139-a45fc3286892?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwcm9kdWN0JTIwbW9ja3VwfGVufDB8fHx8MTc2MTA1NDk2OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "product mockup"
+    }
+  ]
 }

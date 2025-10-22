@@ -17,10 +17,10 @@ export function Hero() {
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <div className="space-y-8 text-center lg:text-left">
             <h1 className="text-4xl lg:text-5xl font-extrabold text-primary tracking-tighter">
-              Recupere seu tempo, sua energia e o prazer de ensinar.
+              Você está lutando pra dar conta de tudo... mas parece que nunca é o bastante?
             </h1>
             <p className="text-lg text-muted-foreground max-w-xl mx-auto lg:mx-0">
-              Recupere seu tempo e o prazer de ensinar com o Aula Mágica — um pacote com mais de 700 atividades prontas, lindas e 100% alinhadas à BNCC.
+              A solução que devolve seu tempo, clareza e controle em sala de aula.
             </p>
             <ul className="space-y-3 inline-block text-left mx-auto lg:mx-0">
               {benefits.map((benefit) => (
@@ -38,7 +38,7 @@ export function Hero() {
           </div>
           <div className="flex justify-center items-center">
             <Image
-              src="/images/familia-estudando-matematica.jpg"
+              src="https://images.unsplash.com/photo-1531548623149-552467531d25?q=80&w=600&auto=format&fit=crop"
               alt="Uma família feliz aprendendo matemática junta em casa, com pais ajudando duas crianças com seus estudos."
               width={600}
               height={500}

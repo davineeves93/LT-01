@@ -17,10 +17,10 @@ export function Hero() {
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <div className="space-y-8 text-center lg:text-left">
             <h1 className="text-4xl lg:text-5xl font-extrabold text-primary tracking-tighter">
-              Você está lutando pra dar conta de tudo... mas parece que nunca é o bastante?
+              Você está exausta de planejar aulas e ainda ouvir que precisa ser mais criativa?
             </h1>
             <p className="text-lg text-muted-foreground max-w-xl mx-auto lg:mx-0">
-              A solução que devolve seu tempo, clareza e controle em sala de aula.
+              Recupere seu tempo, sua energia e o prazer de ensinar.
             </p>
             <ul className="space-y-3 inline-block text-left mx-auto lg:mx-0">
               {benefits.map((benefit) => (

@@ -17,10 +17,10 @@ export function Hero() {
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <div className="space-y-8 text-center lg:text-left">
             <h1 className="text-4xl lg:text-5xl font-extrabold text-primary tracking-tighter">
-              Você está exausta de planejar aulas e ainda ouvir que precisa ser mais criativa?
+              Recupere seu tempo, sua energia e o prazer de ensinar.
             </h1>
             <p className="text-lg text-muted-foreground max-w-xl mx-auto lg:mx-0">
-              Recupere seu tempo e o prazer de ensinar com o Aula Mágica — um pacote com mais de 700 atividades prontas, lindas e 100% alinhadas à BNCC.
+              Um material completo e pronto para uso, criado para transformar o aprendizado de matemática em algo leve, divertido e encantador — na escola ou em casa.
             </p>
             <ul className="space-y-3 inline-block text-left mx-auto lg:mx-0">
               {benefits.map((benefit) => (

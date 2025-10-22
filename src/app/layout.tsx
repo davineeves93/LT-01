@@ -5,7 +5,7 @@ import { Analytics } from '@/components/analytics';
 
 export const metadata: Metadata = {
   title: 'Aula Mágica',
-  description: 'Recupere seu tempo e o prazer de ensinar com o Aula Mágica — um pacote com mais de 700 atividades prontas, lindas e 100% alinhadas à BNCC.',
+  description: 'Um material completo e pronto para uso, criado para transformar o aprendizado de matemática em algo leve, divertido e encantador — na escola ou em casa.',
 };
 
 export default function RootLayout({

@@ -29,7 +29,7 @@ export function Solution() {
     <section id="solution" className="py-16 sm:py-24 bg-background">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <h2 className="text-3xl sm:text-4xl font-bold text-primary tracking-tight">
-          A solução que devolve seu tempo, clareza e controle em sala de aula.
+          Atividades prontas que organizam seu tempo e reacendem sua criatividade.
         </h2>
         <p className="mt-4 text-lg text-muted-foreground max-w-3xl mx-auto">
           Tudo o que você precisa para tornar suas aulas de matemática inesquecíveis está aqui, em um só lugar.

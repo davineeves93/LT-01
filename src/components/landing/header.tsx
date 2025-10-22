@@ -31,7 +31,7 @@ export function Header() {
             </span>
           </Link>
           <nav className="flex">
-            <Button asChild size="sm" className="bg-accent hover:bg-accent/90 text-accent-foreground font-bold shadow-sm sm:size-auto">
+            <Button asChild size="default" className="bg-accent hover:bg-accent/90 text-accent-foreground font-bold shadow-md sm:text-base">
               <Link href="#planos">Escolher Pacote</Link>
             </Button>
           </nav>

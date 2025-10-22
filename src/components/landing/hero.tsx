@@ -17,10 +17,10 @@ export function Hero() {
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <div className="space-y-8 text-center lg:text-left">
             <h1 className="text-4xl lg:text-5xl font-extrabold text-primary tracking-tighter">
-              Você está exausta de planejar aulas e ainda ouvir que precisa ser mais criativa?
+              Recupere seu tempo e o prazer de ensinar com o Aula Mágica — um pacote com mais de 700 atividades prontas, lindas e 100% alinhadas à BNCC.
             </h1>
             <p className="text-lg text-muted-foreground max-w-xl mx-auto lg:mx-0">
-              Recupere seu tempo, sua energia e o prazer de ensinar.
+              Um material completo e pronto para uso, criado para transformar o aprendizado de matemática em algo leve, divertido e encantador — na escola ou em casa.
             </p>
             <ul className="space-y-3 inline-block text-left mx-auto lg:mx-0">
               {benefits.map((benefit) => (
@@ -38,13 +38,13 @@ export function Hero() {
           </div>
           <div className="flex justify-center items-center">
             <Image
-              src="https://images.unsplash.com/photo-1531548623149-552467531d25?q=80&w=600&auto=format&fit=crop"
-              alt="Uma família feliz aprendendo matemática junta em casa, com pais ajudando duas crianças com seus estudos."
+              src="https://i.ibb.co/5h7jVwSz/landingpage-math-mobile.webp"
+              alt="Material didático de matemática para crianças, mostrando atividades e desenhos coloridos."
               width={600}
               height={500}
               className="rounded-2xl shadow-2xl object-cover"
               priority
-              data-ai-hint="family learning"
+              data-ai-hint="math activities kids"
             />
           </div>
         </div>

@@ -38,8 +38,8 @@ export function Hero() {
           </div>
           <div className="flex justify-center items-center">
             <Image
-              src="https://i.ibb.co/5h7jVwSz/landingpage-math-mobile.webp"
-              alt="Material didático de matemática para crianças, mostrando atividades e desenhos coloridos."
+              src="https://i.ibb.co/nNZgt3pf/Chat-GPT-Image-22-de-out-de-2025-12-52-27.png"
+              alt="Crianças aprendendo matemática de forma divertida com ilustrações coloridas."
               width={600}
               height={500}
               className="rounded-2xl shadow-2xl object-cover"

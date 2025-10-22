@@ -3,8 +3,8 @@
     {
       "id": "hero-product-image",
       "description": "Uma ilustração de uma professora e pais ajudando crianças com atividades de matemática.",
-      "imageUrl": "https://storage.googleapis.com/project-spark-341314.appspot.com/static/d12224d5-24e6-427d-959c-0975a3848037.jpeg",
-      "imageHint": "teacher students math"
+      "imageUrl": "/images/familia-estudando-matematica.jpg",
+      "imageHint": "family learning math"
     }
   ]
 }

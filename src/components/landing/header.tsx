@@ -23,15 +23,15 @@ export function Header() {
       scrolled ? "bg-background/80 backdrop-blur-sm shadow-md" : "bg-transparent"
     )}>
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-20">
-          <Link href="/" className="flex items-center gap-3 group">
-            <BookOpen className="h-8 w-8 text-primary transition-transform group-hover:rotate-[-5deg]" />
-            <span className="text-xl font-bold text-primary tracking-tight">
+        <div className="flex items-center justify-between h-16 sm:h-20">
+          <Link href="/" className="flex items-center gap-2 sm:gap-3 group">
+            <BookOpen className="h-7 w-7 sm:h-8 sm:w-8 text-primary transition-transform group-hover:rotate-[-5deg]" />
+            <span className="text-lg sm:text-xl font-bold text-primary tracking-tight">
               Aula Mágica
             </span>
           </Link>
           <nav className="flex">
-            <Button asChild className="bg-accent hover:bg-accent/90 text-accent-foreground font-bold shadow-sm">
+            <Button asChild size="sm" className="bg-accent hover:bg-accent/90 text-accent-foreground font-bold shadow-sm sm:size-auto">
               <Link href="#planos">Escolher Pacote</Link>
             </Button>
           </nav>

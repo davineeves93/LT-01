@@ -51,20 +51,20 @@ const SalesPopup = () => {
           animate={{ opacity: 1, y: 0, scale: 1 }}
           exit={{ opacity: 0, y: 20, scale: 0.9 }}
           transition={{ duration: 0.5, ease: 'easeInOut' }}
-          className="fixed bottom-5 left-5 z-50 w-full max-w-sm"
+          className="fixed bottom-4 left-4 right-4 sm:left-5 sm:right-auto z-50 w-auto max-w-sm"
         >
           <div className="bg-card rounded-xl shadow-2xl border border-border/50 p-4">
-            <div className="flex items-start gap-4">
-              <div className="bg-primary/10 text-primary p-3 rounded-full">
-                <ShoppingCart className="h-6 w-6" />
+            <div className="flex items-start gap-3 sm:gap-4">
+              <div className="bg-primary/10 text-primary p-2 sm:p-3 rounded-full">
+                <ShoppingCart className="h-5 w-5 sm:h-6 sm:w-6" />
               </div>
               <div className="flex-grow">
-                <p className="font-semibold text-primary">{purchase.name} de {purchase.location}</p>
-                <p className="text-sm text-muted-foreground">acabou de adquirir o Aula Mágica.</p>
+                <p className="font-semibold text-primary text-sm sm:text-base">{purchase.name} de {purchase.location}</p>
+                <p className="text-xs sm:text-sm text-muted-foreground">acabou de adquirir o Aula Mágica.</p>
                 <p className="text-xs text-muted-foreground/80 mt-1">{purchase.time}</p>
               </div>
               <button onClick={() => setIsVisible(false)} className="text-muted-foreground hover:text-primary transition-colors">
-                <X className="h-5 w-5" />
+                <X className="h-4 w-4 sm:h-5 sm:w-5" />
               </button>
             </div>
           </div>

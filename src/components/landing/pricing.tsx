@@ -38,28 +38,28 @@ export function Pricing() {
     <section id="planos" className="py-16 sm:py-24 bg-white">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
-          <h2 className="text-3xl sm:text-4xl font-bold text-primary tracking-tight">Escolha o pacote ideal para você</h2>
-          <p className="mt-4 text-lg text-muted-foreground">Comece a transformar suas aulas hoje mesmo com um investimento único.</p>
+          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-primary tracking-tight">Escolha o pacote ideal para você</h2>
+          <p className="mt-4 text-base sm:text-lg text-muted-foreground">Comece a transformar suas aulas hoje mesmo com um investimento único.</p>
         </div>
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch max-w-4xl mx-auto">
           {plans.map((plan) => (
             <Card key={plan.name} className={cn(
               "flex flex-col h-full shadow-lg transition-all duration-300",
-              plan.isFeatured ? "border-accent border-2 relative shadow-2xl scale-105" : "hover:shadow-xl"
+              plan.isFeatured ? "border-accent border-2 relative shadow-2xl lg:scale-105" : "hover:shadow-xl"
             )}>
-              {plan.isFeatured && <div className="absolute -top-4 left-1/2 -translate-x-1/2 bg-accent text-accent-foreground px-4 py-1 rounded-full text-sm font-bold shadow-md">MAIS POPULAR</div>}
+              {plan.isFeatured && <div className="absolute -top-4 left-1/2 -translate-x-1/2 bg-accent text-accent-foreground px-4 py-1 rounded-full text-xs sm:text-sm font-bold shadow-md">MAIS POPULAR</div>}
               <CardHeader className="text-center pt-8">
-                <CardTitle className="text-2xl font-semibold text-primary">{plan.name}</CardTitle>
-                <CardDescription className="text-base pt-1">{plan.description}</CardDescription>
+                <CardTitle className="text-xl sm:text-2xl font-semibold text-primary">{plan.name}</CardTitle>
+                <CardDescription className="text-sm sm:text-base pt-1">{plan.description}</CardDescription>
               </CardHeader>
               <CardContent className="flex-grow">
-                <div className="text-center my-6">
-                  <span className="text-muted-foreground text-sm">R$</span>
-                  <span className="text-5xl font-bold text-primary">{plan.price.split(',')[0]}</span>
-                  <span className="text-xl font-bold text-primary">,{plan.price.split(',')[1]}</span>
-                  <p className="text-muted-foreground text-sm mt-1">pagamento único</p>
+                <div className="text-center my-4 sm:my-6">
+                  <span className="text-sm text-muted-foreground">R$</span>
+                  <span className="text-4xl sm:text-5xl font-bold text-primary">{plan.price.split(',')[0]}</span>
+                  <span className="text-lg sm:text-xl font-bold text-primary">,{plan.price.split(',')[1]}</span>
+                  <p className="text-muted-foreground text-xs sm:text-sm mt-1">pagamento único</p>
                 </div>
-                <ul className="space-y-3">
+                <ul className="space-y-3 text-sm sm:text-base">
                   {plan.features.map((feature) => (
                     <li key={feature} className="flex items-start gap-3">
                       <Check className="h-5 w-5 text-green-500 mt-1 flex-shrink-0" />
@@ -68,7 +68,7 @@ export function Pricing() {
                   ))}
                 </ul>
               </CardContent>
-              <CardFooter className="p-6">
+              <CardFooter className="p-4 sm:p-6">
                 <Button asChild size="lg" className={cn(
                   "w-full font-bold text-base",
                   plan.isFeatured ? "bg-accent hover:bg-accent/90 text-accent-foreground shadow-lg" : "bg-primary hover:bg-primary/90 text-primary-foreground"

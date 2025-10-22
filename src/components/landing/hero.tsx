@@ -17,7 +17,7 @@ export function Hero() {
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <div className="space-y-8 text-center lg:text-left">
             <h1 className="text-4xl lg:text-5xl font-extrabold text-primary tracking-tighter">
-              Recupere seu tempo e o prazer de ensinar com o Aula Mágica — um pacote com mais de 700 atividades prontas, lindas e 100% alinhadas à BNCC.
+              Recupere seu tempo, sua energia e o prazer de ensinar.
             </h1>
             <p className="text-lg text-muted-foreground max-w-xl mx-auto lg:mx-0">
               Um material completo e pronto para uso, criado para transformar o aprendizado de matemática em algo leve, divertido e encantador — na escola ou em casa.

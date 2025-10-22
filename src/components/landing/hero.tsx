@@ -36,17 +36,16 @@ export function Hero() {
               </Button>
             </div>
           </div>
-          <div className="relative w-full aspect-square lg:aspect-[6/5] rounded-2xl overflow-hidden shadow-2xl group">
-             <div className="absolute inset-0 bg-primary/5 group-hover:bg-transparent transition-colors duration-300 z-10"></div>
-              <Image
-                src="/images/familia-estudando-matematica.jpg"
-                alt="Uma família feliz aprendendo matemática junta em casa, com pais ajudando duas crianças com seus estudos."
-                fill
-                className="object-cover group-hover:scale-105 transition-transform duration-500"
-                sizes="(max-width: 1024px) 100vw, 50vw"
-                priority
-                data-ai-hint="family learning"
-              />
+          <div className="flex justify-center items-center">
+            <Image
+              src="/images/familia-estudando-matematica.jpg"
+              alt="Uma família feliz aprendendo matemática junta em casa, com pais ajudando duas crianças com seus estudos."
+              width={600}
+              height={500}
+              className="rounded-2xl shadow-2xl object-cover"
+              priority
+              data-ai-hint="family learning"
+            />
           </div>
         </div>
       </div>

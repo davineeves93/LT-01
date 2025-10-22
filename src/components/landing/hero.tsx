@@ -20,7 +20,7 @@ export function Hero() {
               Recupere seu tempo, sua energia e o prazer de ensinar.
             </h1>
             <p className="text-lg text-muted-foreground max-w-xl mx-auto lg:mx-0">
-              Um material completo e pronto para uso, criado para transformar o aprendizado de matemática em algo leve, divertido e encantador — na escola ou em casa.
+              Recupere seu tempo e o prazer de ensinar com o Aula Mágica — um pacote com mais de 700 atividades prontas, lindas e 100% alinhadas à BNCC.
             </p>
             <ul className="space-y-3 inline-block text-left mx-auto lg:mx-0">
               {benefits.map((benefit) => (

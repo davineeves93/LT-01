@@ -15,6 +15,17 @@ export function Hero() {
       <div className="absolute inset-0 bg-gradient-to-b from-background via-white to-white"></div>
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
+          <div className="flex justify-center items-center">
+            <Image
+              src="https://i.ibb.co/nNZgt3pf/Chat-GPT-Image-22-de-out-de-2025-12-52-27.png"
+              alt="Crianças aprendendo matemática de forma divertida com ilustrações coloridas."
+              width={600}
+              height={500}
+              className="rounded-2xl shadow-2xl object-cover"
+              priority
+              data-ai-hint="math activities kids"
+            />
+          </div>
           <div className="space-y-6 sm:space-y-8 text-center lg:text-left">
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-primary tracking-tighter">
               Recupere seu tempo, sua energia e o prazer de ensinar.
@@ -35,17 +46,6 @@ export function Hero() {
                 <Link href="#planos">Quero transformar minhas aulas agora →</Link>
               </Button>
             </div>
-          </div>
-          <div className="flex justify-center items-center lg:order-first">
-            <Image
-              src="https://i.ibb.co/nNZgt3pf/Chat-GPT-Image-22-de-out-de-2025-12-52-27.png"
-              alt="Crianças aprendendo matemática de forma divertida com ilustrações coloridas."
-              width={600}
-              height={500}
-              className="rounded-2xl shadow-2xl object-cover"
-              priority
-              data-ai-hint="math activities kids"
-            />
           </div>
         </div>
       </div>

@@ -27,11 +27,10 @@ export function Hero() {
           {/* Coluna de Texto */}
           <div className="space-y-6 sm:space-y-8 text-center lg:text-left">
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-primary tracking-tighter">
-              Chega de passar horas montando folhas de Matemática.
-              Tenha um ano inteiro de aulas prontas — lindas, lúdicas e alinhadas à BNCC.
+              Recupere seu tempo, sua energia e o prazer de ensinar.
             </h1>
             <p className="text-base sm:text-lg text-muted-foreground max-w-xl mx-auto lg:mx-0">
-              Mais de 700 atividades organizadas por ano + 7 bônus pedagógicos para facilitar seu planejamento e transformar suas aulas em experiências divertidas e eficazes.
+              Um material completo e pronto para uso, criado para transformar o aprendizado de matemática em algo leve, divertido e encantador — na escola ou em casa.
             </p>
             <ul className="space-y-3 inline-block text-left mx-auto lg:mx-0">
               {benefits.map((benefit) => (
@@ -43,7 +42,7 @@ export function Hero() {
             </ul>
             <div className="flex justify-center lg:justify-start pt-2">
               <Button asChild size="lg" className="w-full sm:w-auto bg-accent hover:bg-accent/90 text-accent-foreground font-bold text-base sm:text-lg shadow-lg transform hover:scale-105 transition-transform duration-300">
-                <Link href="#planos">Quero garantir meu material completo →</Link>
+                <Link href="#planos">Quero Agora!</Link>
               </Button>
             </div>
           </div>

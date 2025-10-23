@@ -12,10 +12,10 @@ export function Hero() {
   ];
 
   const guarantees = [
-    { icon: <Check className="h-7 w-7 text-primary" />, text: "Alinhado à BNCC" },
-    { icon: <ShieldCheck className="h-7 w-7 text-primary" />, text: "Compra 100% segura" },
-    { icon: <Download className="h-7 w-7 text-primary" />, text: "Download imediato" },
-    { icon: <Award className="h-7 w-7 text-primary" />, text: "Garantia de 7 dias" },
+    { icon: <Check className="h-7 w-7 text-green-600" />, text: "Alinhado à BNCC" },
+    { icon: <ShieldCheck className="h-7 w-7 text-green-600" />, text: "Compra 100% segura" },
+    { icon: <Download className="h-7 w-7 text-green-600" />, text: "Download imediato" },
+    { icon: <Award className="h-7 w-7 text-green-600" />, text: "Garantia de 7 dias" },
   ];
 
   return (
@@ -24,27 +24,6 @@ export function Hero() {
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative">
         <div className="grid lg:grid-cols-2 gap-12 items-start">
           
-          {/* Coluna da Imagem e Garantias */}
-          <div className="flex flex-col items-center gap-8 lg:order-last">
-            <Image
-              src="https://i.ibb.co/nNZgt3pf/Chat-GPT-Image-22-de-out-de-2025-12-52-27.png"
-              alt="Material didático 'Atividades de Matemática' em livro e tablet."
-              width={600}
-              height={500}
-              className="rounded-2xl shadow-2xl object-cover"
-              priority
-              data-ai-hint="math activities product mockup"
-            />
-            <div className="grid grid-cols-2 gap-4 sm:gap-6 w-full max-w-md">
-              {guarantees.map((item) => (
-                <div key={item.text} className="flex items-center justify-center gap-3 p-5 border rounded-xl bg-white/60 shadow-sm">
-                  {item.icon}
-                  <span className="font-semibold text-primary/90 text-sm sm:text-base">{item.text}</span>
-                </div>
-              ))}
-            </div>
-          </div>
-
           {/* Coluna de Texto */}
           <div className="space-y-6 sm:space-y-8 text-center lg:text-left">
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-primary tracking-tighter">
@@ -65,6 +44,27 @@ export function Hero() {
               <Button asChild size="lg" className="w-full sm:w-auto bg-accent hover:bg-accent/90 text-accent-foreground font-bold text-base sm:text-lg shadow-lg transform hover:scale-105 transition-transform duration-300">
                 <Link href="#planos">Quero Agora!</Link>
               </Button>
+            </div>
+          </div>
+
+          {/* Coluna da Imagem e Garantias */}
+          <div className="flex flex-col items-center gap-8">
+            <Image
+              src="https://i.ibb.co/nNZgt3pf/Chat-GPT-Image-22-de-out-de-2025-12-52-27.png"
+              alt="Material didático 'Atividades de Matemática' em livro e tablet."
+              width={600}
+              height={500}
+              className="rounded-2xl shadow-2xl object-cover"
+              priority
+              data-ai-hint="math activities product mockup"
+            />
+            <div className="grid grid-cols-2 gap-4 sm:gap-6 w-full max-w-[600px]">
+              {guarantees.map((item) => (
+                <div key={item.text} className="flex items-center justify-center gap-3 p-5 border rounded-xl bg-white/60 shadow-sm">
+                  {item.icon}
+                  <span className="font-semibold text-primary/90 text-sm sm:text-base">{item.text}</span>
+                </div>
+              ))}
             </div>
           </div>
 

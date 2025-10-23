@@ -2,6 +2,7 @@ import { Header } from '@/components/landing/header';
 import { Hero } from '@/components/landing/hero';
 import { PainPoints } from '@/components/landing/pain-points';
 import { Solution } from '@/components/landing/solution';
+import { Testimonials } from '@/components/landing/testimonials';
 import { Pricing } from '@/components/landing/pricing';
 import { Footer } from '@/components/landing/footer';
 import AnimatedSection from '@/components/landing/animated-section';
@@ -18,6 +19,9 @@ export default function Home() {
         </AnimatedSection>
         <AnimatedSection>
           <Solution />
+        </AnimatedSection>
+        <AnimatedSection>
+          <Testimonials />
         </AnimatedSection>
         <AnimatedSection>
           <Pricing />
